@@ -1,0 +1,7 @@
+.movie_filter {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+     list-style-type: none;  
+     gap: 4px;
+}

@@ -1,0 +1,81 @@
+.Moviecard{
+    border-radius: 10px;
+    cursor: pointer;
+    /* margin: 0px 8px; */
+    overflow: hidden !important;
+    position: relative;
+    margin-top: 50px;
+    background-color: #00000000 !important;
+    transition: all 0.2s ease-in-out;
+}
+
+.Moviecard:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); 
+}
+
+/* .Moviecard:hover img 
+{
+    opacity: 0.3;
+} */    
+.Movie_cards {
+       display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-bottom: 120px;
+}
+
+
+.Movie_poster{
+ background: rgba(141, 140, 140, 0);
+    bottom: 0;
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 0px 30px 30px 5px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 3px; 
+    opacity: 0;
+     transition: all 0.2s ease-in-out;
+}
+
+.Moviecard .Movie_poster:hover{
+    opacity: 1;
+}
+
+.Movie_poster h3{
+    margin-top: 50px;
+    line-height: 1em;
+    font-size: 26px;
+    font-weight: 900;
+    color: red;
+    /* color: rgb(246, 250, 6);*/
+} 
+.Movie_rate p
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: yellow;
+    font-weight: bold;
+}
+
+
+.Movie_date_rate 
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+     font-weight: bold;
+     color: yellow;
+} 
+
+.Movie_Description p{
+    font-size: 18px;
+    font-weight: 500;
+}

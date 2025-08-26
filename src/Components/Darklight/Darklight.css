@@ -1,0 +1,90 @@
+.darklight_mode_input{
+    appearance: none;   /* remove default checkbox look */
+   -webkit-appearance: none;
+   -moz-appearance: none;
+
+
+    background: rgb(190, 190, 190);
+    width: 80px;
+    height:40px;
+    position: relative;
+    border-radius: 30px;
+    outline: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+}
+
+.darklight_mode_input::after 
+{
+   content: "";
+   background: white;
+   position: absolute;
+   top: 5px;
+   left: 5px;
+   width: 30px;
+   height: 30px;
+   border-radius: 20px;
+}
+
+.darklight_mode_input:checked{
+    background: rgb(240, 177, 4);
+}
+
+.darklight_mode_input:checked::after 
+{
+  transform: translateX(40px);
+  background: rgb(32, 32, 32);
+} 
+
+
+/* Darklight.css */
+body.light-mode {
+   color: rgb(15, 15, 15);
+  background-color: rgb(250, 247, 247);
+}
+
+
+body.dark-mode {
+  background-color: rgb(15, 15, 15);
+  color: rgb(252, 251, 251);
+}
+
+.navbar-links a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.3s ease;
+}
+
+/* Light Mode Navbar */
+body.light-mode .navbar-links a {
+  color: black;   
+}
+
+/* Dark Mode Navbar */
+body.dark-mode .navbar-links a {
+  color: white;  
+}
+
+body.light-mode .movie_sorting {
+  background: black;
+  color: white;
+}
+
+
+/* body.light-mode .Movie_Description p {
+  color: rgb(7, 7, 7);
+} */
+
+
+body.dark-mode .Moviecard:hover img 
+{
+    opacity: 0.3;
+}
+
+body.light-mode .Moviecard:hover img 
+{
+    opacity: 0.4;
+}
